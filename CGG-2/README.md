@@ -60,9 +60,15 @@ Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd co
 | HG90 | Burner operating hours | h | r |
 | HG91 | Burner starts | — | r |
 
-### Error History (HG80–HG89)
+### Error History
 
-Ten error history registers (HG80–HG89). Raw 2-byte values, encoding is proprietary and not fully decoded.
+Registers TN555–TN574: ten entries of two registers each. `hg_fehler_raw` / `hg_fehler_zeit` is the newest entry (HG80 on the BM display), `hg_fehler_s8_*` the second newest, `hg_fehler_s0_*` the oldest (HG89).
+
+```
+error number = raw % 256
+sub-byte     = raw // 256
+zeit         = value of hg9x when the entry was stored
+```
 
 ---
 
