@@ -1,7 +1,7 @@
 # type (r;w;u;1-9),class,name,comment,QQ,ZZ,PBSB,ID,field1,part (m;s),type / templates,divider / values,unit,comment,field2,part (m;s),type / templates,divider / values
 r,feuerung,temp_burner,Kesseltemperatur,,08,5022,CC0D00,,,UIN,10,°C,Kesseltemperatur,,,,
 r,feuerung,performance_burner,Geraeteleistung,,08,5022,CC6F01,,,UCH,,%,Geraeteleistung,,,,
-r,feuerung,fw_version_burner,Brenner Software Version,,08,5022,CC9A01,,,UCH,,,Brenner Software Version,,,,
+r,feuerung,fw_version_burner,Brenner Software Version,,08,5022,CC9A01,,,UIN,,,Brenner Software Version,,,,
 r,feuerung,no_of_firing,Anzahl Zuendungen,,08,5022,CC2602,,,UIN,,,Anzahl Zuendungen (unteres Wort; siehe tn551_high_word),,,,
 r,feuerung,op_hrs_heating,Betriebsstunden Brenner,,08,5022,CC2A02,,,UIN,,hours,Betriebsstunden Brenner,,,,
 r,feuerung,op_hrs_supply,Betriebsstunden am Netz,,08,5022,CC2802,,,UIN,,hours,Betriebsstunden am Netz (unteres Wort; siehe tn553_high_word),,,,
