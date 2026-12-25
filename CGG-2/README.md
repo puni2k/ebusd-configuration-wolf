@@ -111,4 +111,4 @@ zeit         = value of hg9x when the entry was stored
 
 - Wolf installation manual CGU-2/CGG-2 (3062159_1209) — HG parameter ranges and the HG21 note; the ranges of HG16, HG17 and HG22 come from the Wolf parameter list in ism7mqtt
 - [ism7mqtt](https://github.com/zivillian/ism7mqtt) — Wolf SmartSet parameter extraction (TelegramNr mapping)
-- FHEM forum topic 95173 — early Wolf CGG-2 eBUS findings
+- [FHEM forum topic 95173](https://forum.fhem.de/index.php?topic=95173) — early Wolf eBUS configuration by pink99panther
