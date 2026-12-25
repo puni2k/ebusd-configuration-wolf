@@ -1,26 +1,25 @@
-[README_puni2k.md](https://github.com/user-attachments/files/28066771/README_puni2k.md)
 # Wolf CGG-2 ebusd Configuration
 
-ebusd configuration for the **Wolf CGG-2** gas condensing boiler with **Wolf BM** control module.
+ebusd configuration for the **Wolf CGG-2** gas boiler (non-condensing).
 
 Tested with:
-- Wolf CGG-2-18 (Feuerungsautomat: Kromschröder, SW=0204)
+- Wolf CGG-2-18 (burner control, eBUS slave 0x08)
+
+More details (Home Assistant integration, BM control module, broadcasts) are in [realResi/ebusd-wolf-cgg2](https://github.com/realResi/ebusd-wolf-cgg2).
 
 ---
 
 ## Bus Layout
 
 ```
-QQ=03 / ZZ=08  — Feuerungsautomat (boiler controller, Kromschröder)
-QQ=30 / ZZ=35  — BM control module (master/slave)
-QQ=0f / ZZ=0a  — Funk-Empfänger (wireless receiver)
+QQ=03 / ZZ=08  — burner control (Feuerungsautomat) of the CGG-2
 ```
+
+Identification (`hex -n 08 0704`): manufacturer 0x40, ID `01 1d 00 40 01`, SW `ffff`. ebusd shows 0x40 as "ENCON".
 
 ---
 
-## Working Parameters
-
-### Operating Data (circuit: feuerung, ZZ=08, PBSB=5022)
+## Operating Data (circuit: feuerung, ZZ=08, PBSB=5022)
 
 | Name | Register | Description |
 |---|---|---|
@@ -60,7 +59,9 @@ Bit fields (bits counted from 0; names from the Wolf parameter list in ism7mqtt)
 | 6 | | output A1 |
 | 7 | demand; on this unit only set during DHW cylinder charging | |
 
-### HG Parameters (circuit: feuerung)
+---
+
+## HG Parameters (circuit: feuerung)
 
 Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd confirms a write with `done` or `empty`; read the value back to be sure.
 
@@ -84,7 +85,9 @@ Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd co
 | HG90 | Burner operating hours | h | r |
 | HG91 | Burner starts | lower word | r |
 
-### Error History
+---
+
+## Error History
 
 Registers TN555–TN574: ten entries of two registers each. `hg_fehler_raw` / `hg_fehler_zeit` is the newest entry (HG80 on the BM display), `hg_fehler_s8_*` the second newest, `hg_fehler_s0_*` the oldest (HG89).
 
@@ -100,16 +103,6 @@ zeit         = value of hg9x when the entry was stored
 
 - **`temp_return`** (return temperature): no sensor fitted in CGG-2 hardware — register always returns 0x7FFF
 - **Passive broadcast decoding** (PBSB=0503, PBSB=0800): `b`-type passive matching does not work in ebusd v26 for these message types
-
----
-
-## Bus Scan Result
-
-```
-address 08: slave  MF=Kromschroeder  SW=0204  (Feuerungsautomat)
-address 0a: slave  MF=Kromschroeder  SW=0204  (Funk-Empfänger slave)
-address 35: slave  MF=Kromschroeder  SW=0204  (BM slave)
-```
 
 ---
 
