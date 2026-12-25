@@ -101,8 +101,9 @@ zeit         = value of hg9x when the entry was stored
 
 ## Known Limitations
 
-- **`temp_return`** (return temperature): no sensor fitted in CGG-2 hardware — register always returns 0x7FFF
-- **Passive broadcast decoding** (PBSB=0503, PBSB=0800): `b`-type passive matching does not work in ebusd v26 for these message types
+- **`temp_return`** (return temperature, CC1600): no valid value on this unit; the register always returns 0x8000.
+- A register that returns 0x8000 (32768 or 3276.8) has no valid value.
+- The CGG-2 does not evaluate the first ID byte (CRC8, polynomial 0x5C).
 
 ---
 
