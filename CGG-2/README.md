@@ -23,11 +23,11 @@ Identification (`hex -n 08 0704`): manufacturer 0x40, ID `01 1d 00 40 01`, SW `f
 
 | Name | Register | Description |
 |---|---|---|
-| `temp_burner` | CC0D00 | Boiler temperature °C |
+| `temp_burner` | CC0D00 | Boiler temperature °C (same register as `vorlauf_ist`) |
 | `performance_burner` | CC6F01 | Modulation % |
-| `no_of_firing` | CC2602 | Burner starts, lower word |
-| `op_hrs_heating` | CC2A02 | Burner operating hours |
-| `op_hrs_supply` | CC2802 | Mains-on hours, lower word |
+| `no_of_firing` | CC2602 | Burner starts, lower word (same register as `hg91`) |
+| `op_hrs_heating` | CC2A02 | Burner operating hours (same register as `hg90`) |
+| `op_hrs_supply` | CC2802 | Mains-on hours, lower word (same register as `hg9x`) |
 | `vorlauf_soll` | b80200 | Flow setpoint °C |
 | `vorlauf_ist` | 280d00 | Flow actual °C |
 | `warmwasser_soll` | e40300 | DHW setpoint °C |
