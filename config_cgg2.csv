@@ -20,8 +20,8 @@ r,feuerung,hg11,HG 11 - Warmwasserschnellstart,,08,5022,a56a01,ww_schnellstart,,
 r,feuerung,hg12,HG 12 - Gasart,,08,5022,f96b01,gas_art,,UIN,,,Gasart (1 = Erdgas; 0 = Fluessiggas),,,,
 r,feuerung,hg13,HG 13 - Parametrierbarer Eingang E1,,08,5022,7e5b0a,eingang_e1,,UCH,,,Parametrierbarer Eingang E1 (1-10; 0/3/4/9/11 = ohne Funktion),,,,
 w,feuerung,hg13,HG 13 - Parametrierbarer Eingang E1,,03,5023,005b0a,eingang_e1,,UCH,,,Parametrierbarer Eingang E1 (1-10; 0/3/4/9/11 = ohne Funktion),suffix,,HEX:4,=9d010000
-r,feuerung,hg15,HG 15 - Speicherhysterese,,08,5022,794001,hysterese_speicher,,UIN,10,°C,Speicherhysterese (1-30),,,,
-w,feuerung,hg15,HG 15 - Speicherhysterese,,03,5023,004001,hysterese_speicher,,UIN,10,°C,Speicherhysterese (1-30),suffix,,HEX:4,=9d010000
+r,feuerung,hg15,HG 15 - Speicherhysterese,,08,5022,794001,hysterese_speicher,,UIN,10,K,Speicherhysterese (1-30),,,,
+w,feuerung,hg15,HG 15 - Speicherhysterese,,03,5023,004001,hysterese_speicher,,UIN,10,K,Speicherhysterese (1-30),suffix,,HEX:4,=9d010000
 r,feuerung,hg16,HG 16 - Pumpenleistung HK minimal,,08,5022,b95501,pumpenleistung_hk_min,,UIN,,%,Pumpenleistung HK minimal (20-100),,,,
 w,feuerung,hg16,HG 16 - Pumpenleistung HK minimal,,03,5023,005501,pumpenleistung_hk_min,,UIN,,%,Pumpenleistung HK minimal (20-100),suffix,,HEX:4,=9d010000
 r,feuerung,hg17,HG 17 - Pumpenleistung HK maximal,,08,5022,5d5601,pumpenleistung_hk_max,,UIN,,%,Pumpenleistung HK maximal (20-100),,,,
