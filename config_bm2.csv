@@ -61,3 +61,10 @@ w,bm2,set_programmwahl_auto_kuehlen,Programmwahl auf auto_kuehlen setzen,,35,502
 w,bm2,set_programmwahl_permanent,Programmwahl auf permanent setzen,,35,5023,884123,wert,,HEX:6,=04005d010000,,TelegramNr 9025 Wert 4 + Suffix
 w,bm2,set_programmwahl_permanent_kuehlen,Programmwahl auf permanent_kuehlen setzen,,35,5023,184123,wert,,HEX:6,=05005d010000,,TelegramNr 9025 Wert 5 + Suffix
 w,bm2,set_programmwahl_sparen,Programmwahl auf sparen setzen,,35,5023,F44123,wert,,HEX:6,=06005d010000,,TelegramNr 9025 Wert 6 + Suffix
+r,bm2,urlaubsmodus,Urlaubsmodus,,35,5022,B7A127,urlaubsmodus,,UIN,0x00=Aus;0x01=Ein,,Urlaubsmodus
+r,bm2,urlaubsmodus_start_zeit,Urlaubsmodus Start Uhrzeit,,35,5022,C7A427,urlaubsmodus_start_zeit,,VTM,,,Urlaubsmodus Start Uhrzeit
+r,bm2,urlaubsmodus_start_datum,Urlaubsmodus Start Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000),,35,5022,9BA527,urlaubsmodus_start_datum,,HEX:2,,,Urlaubsmodus Start Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000)
+r,bm2,urlaubsmodus_ende_zeit,Urlaubsmodus Ende Uhrzeit,,35,5022,53A227,urlaubsmodus_ende_zeit,,VTM,,,Urlaubsmodus Ende Uhrzeit
+r,bm2,urlaubsmodus_ende_datum,Urlaubsmodus Ende Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000),,35,5022,0FA327,urlaubsmodus_ende_datum,,HEX:2,,,Urlaubsmodus Ende Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000)
+w,bm2,set_urlaubsmodus_ein,Urlaubsmodus einschalten,,35,5023,A8A127,wert,,HEX:6,=01005d010000,,TelegramNr 10145 Wert 1 + Suffix
+w,bm2,set_urlaubsmodus_aus,Urlaubsmodus ausschalten,,35,5023,38A127,wert,,HEX:6,=00005d010000,,TelegramNr 10145 Wert 0 + Suffix
