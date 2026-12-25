@@ -62,6 +62,7 @@ Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd co
 | HG17 | Max pump speed HC | 20–100 % | r/w |
 | HG21 | Min boiler temp (Wolf manual: must be set above 40 °C to prevent damage) | 20–60 °C | r/w |
 | HG22 | Max boiler temp | 50–90 °C | r/w |
+| HG23 | DHW max temp (`tn385_hg23`) | 60–80 °C | r |
 | HG90 | Burner operating hours | h | r |
 | HG91 | Burner starts | lower word | r |
 

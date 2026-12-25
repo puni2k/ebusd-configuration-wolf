@@ -40,6 +40,7 @@ r,feuerung,warmwasser_ist,Warmwasser Ist-Temperatur,,08,5022,cc0e00,warmwasser_i
 r,feuerung,pwm_pumpe,PWM Pumpe,,08,5022,6d6d01,pwm_pumpe,,UIN,,%,PWM Pumpe,,,,
 r,feuerung,tn551_high_word,Brennerstarts oberes Wort,,08,5022,f62702,high_word,,UIN,,,Brennerstarts = tn551 * 65536 + hg91,,,,
 r,feuerung,tn553_high_word,Netzbetriebsstunden oberes Wort,,08,5022,3a2902,high_word,,UIN,,,Netzbetriebsstunden = tn553 * 65536 + hg9x,,,,
+r,feuerung,tn385_hg23,HG 23 - Warmwassermaximaltemperatur,,08,5022,ad8101,,,SIN,10,°C,Warmwassermaximaltemperatur (60-80),,,,
 r,feuerung,hg_fehler_s0_raw,Historieneintrag aeltester: Nummer + Unterbyte,,08,5022,822b02,fehler_roh,,UIN,,,Fehlernummer (Low-Byte) + Unterbyte (High-Byte),,,,
 r,feuerung,hg_fehler_s0_zeit,Historieneintrag aeltester: Zeitstempel,,08,5022,4a2c02,fehler_zeit,,UIN,,,Stand von hg9x beim Eintrag,,,,
 r,feuerung,hg_fehler_s1_raw,Historieneintrag Slot 1: Nummer + Unterbyte,,08,5022,162d02,fehler_roh,,UIN,,,Fehlernummer (Low-Byte) + Unterbyte (High-Byte),,,,
