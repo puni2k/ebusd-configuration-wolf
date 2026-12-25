@@ -35,30 +35,30 @@ QQ=0f / ZZ=0a  — Funk-Empfänger (wireless receiver)
 | `warmwasser_soll` | e40300 | DHW setpoint °C |
 | `warmwasser_ist` | cc0e00 | DHW actual °C |
 
-### HG Parameters (circuit: feuerung, ZZ=08, PBSB=5022/5023)
+### HG Parameters (circuit: feuerung)
 
-All HG parameters support read (`r`) and write (`w`). Write uses PBSB=5023 with suffix `9d010000`.
+Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd confirms a write with `done` or `empty`; read the value back to be sure.
 
-| Parameter | Description | Range |
-|---|---|---|
-| HG01 | Burner differential | 5–25 K |
-| HG06 | Pump mode | 0–2 |
-| HG07 | Pump run-on time | 0–30 min |
-| HG08 | Max flow temperature | 40–90 °C |
-| HG09 | Burner lockout time | 1–30 min |
-| HG10 | eBUS address | — |
-| HG11 | DHW quick start | 10–60 °C |
-| HG12 | Gas type | — |
-| HG13 | Input E1 function | 0–11 |
-| HG15 | DHW hysteresis | 1–30 K |
-| HG16 | Min pump speed HC | 20–100 % |
-| HG17 | Max pump speed HC | 20–100 % |
-| HG21 | Min boiler temp (corrosion protection) | 20–60 °C (**>40°C strongly recommended**) |
-| HG22 | Max boiler temp | °C |
-| HG74 | Fan speed | U/sec |
-| HG75 | DHW flow rate | l/min |
-| HG90 | Burner operating hours | h |
-| HG91 | Burner starts | — |
+| Parameter | Description | Range | Access |
+|---|---|---|---|
+| HG01 | Burner differential | 5–25 K | r/w |
+| HG06 | Pump mode | 0–2 | r/w |
+| HG07 | Pump run-on time | 0–30 min | r/w |
+| HG08 | Max flow temperature | 40–90 °C | r/w |
+| HG09 | Burner lockout time | 1–30 min | r/w |
+| HG10 | eBUS address | — | r |
+| HG11 | DHW quick start | 10–60 °C | r |
+| HG12 | Gas type | — | r |
+| HG13 | Input E1 function | 0–11 | r/w |
+| HG15 | DHW hysteresis | 1–30 K | r/w |
+| HG16 | Min pump speed HC | 20–100 % | r/w |
+| HG17 | Max pump speed HC | 20–100 % | r/w |
+| HG21 | Min boiler temp (corrosion protection) | 20–60 °C (**>40°C strongly recommended**) | r/w |
+| HG22 | Max boiler temp | °C | r/w |
+| HG74 | Fan speed | U/sec | r |
+| HG75 | DHW flow rate | l/min | r |
+| HG90 | Burner operating hours | h | r |
+| HG91 | Burner starts | — | r |
 
 ### Error History (HG80–HG89)
 
