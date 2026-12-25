@@ -5,6 +5,7 @@ Verified:
 - MM-2 (Most messages have to be requested by polling and have to be chosen according to the configuration of the MM-2)
 - BM-2 (Parameters and status values of a directly connected heating/cooling circuit)
   - Temperature correction: one write message per value (`set_temperaturwahl_*`), because the first ID byte is a CRC that also covers the value. Send them without a value. ebusd may report a read timeout although the value was written, so read it back.
+  - Operating mode: read with `programmwahl_wp`, write with one message per mode (`set_programmwahl_*`).
 
 
 Note: MM-2 configuration file includes only status fields. Configuration parameters are not included.

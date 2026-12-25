@@ -54,3 +54,10 @@ w,bm2,set_temperaturwahl_p25,Temperaturwahl auf +2.5 setzen,,35,5023,F4B527,wert
 w,bm2,set_temperaturwahl_p30,Temperaturwahl auf +3.0 setzen,,35,5023,E0B527,wert,,HEX:6,=1e005d010000,,TelegramNr 10165 Wert +3.0 + Suffix
 w,bm2,set_temperaturwahl_p35,Temperaturwahl auf +3.5 setzen,,35,5023,28B527,wert,,HEX:6,=23005d010000,,TelegramNr 10165 Wert +3.5 + Suffix
 w,bm2,set_temperaturwahl_p40,Temperaturwahl auf +4.0 setzen,,35,5023,68B527,wert,,HEX:6,=28005d010000,,TelegramNr 10165 Wert +4.0 + Suffix
+w,bm2,set_programmwahl_standby,Programmwahl auf standby setzen,,35,5023,704123,wert,,HEX:6,=00005d010000,,TelegramNr 9025 Wert 0 + Suffix
+w,bm2,set_programmwahl_auto,Programmwahl auf auto setzen,,35,5023,E04123,wert,,HEX:6,=01005d010000,,TelegramNr 9025 Wert 1 + Suffix
+w,bm2,set_programmwahl_auto_heizen,Programmwahl auf auto_heizen setzen,,35,5023,0C4123,wert,,HEX:6,=02005d010000,,TelegramNr 9025 Wert 2 + Suffix
+w,bm2,set_programmwahl_auto_kuehlen,Programmwahl auf auto_kuehlen setzen,,35,5023,9C4123,wert,,HEX:6,=03005d010000,,TelegramNr 9025 Wert 3 + Suffix
+w,bm2,set_programmwahl_permanent,Programmwahl auf permanent setzen,,35,5023,884123,wert,,HEX:6,=04005d010000,,TelegramNr 9025 Wert 4 + Suffix
+w,bm2,set_programmwahl_permanent_kuehlen,Programmwahl auf permanent_kuehlen setzen,,35,5023,184123,wert,,HEX:6,=05005d010000,,TelegramNr 9025 Wert 5 + Suffix
+w,bm2,set_programmwahl_sparen,Programmwahl auf sparen setzen,,35,5023,F44123,wert,,HEX:6,=06005d010000,,TelegramNr 9025 Wert 6 + Suffix
