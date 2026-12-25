@@ -48,20 +48,20 @@ Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd co
 
 | Parameter | Description | Range | Access |
 |---|---|---|---|
-| HG01 | Burner differential | 5–25 K | r/w |
+| HG01 | Burner hysteresis | 5–25 K | r/w |
 | HG06 | Pump mode | 0–2 | r/w |
 | HG07 | Pump run-on time | 0–30 min | r/w |
 | HG08 | Max flow temperature | 40–90 °C | r/w |
 | HG09 | Burner lockout time | 1–30 min | r/w |
-| HG10 | eBUS address | — | r |
+| HG10 | eBUS address | 1–4 | r |
 | HG11 | DHW quick start | 10–60 °C | r |
-| HG12 | Gas type | — | r |
-| HG13 | Input E1 function | 0–11 | r/w |
+| HG12 | Gas type (1 = natural gas, 0 = LPG) | 0–1 | r |
+| HG13 | Input E1 function | 1–10; 0, 3, 4, 9 and 11 = no function | r/w |
 | HG15 | DHW hysteresis | 1–30 K | r/w |
 | HG16 | Min pump speed HC | 20–100 % | r/w |
 | HG17 | Max pump speed HC | 20–100 % | r/w |
-| HG21 | Min boiler temp (corrosion protection) | 20–60 °C (**>40°C strongly recommended**) | r/w |
-| HG22 | Max boiler temp | °C | r/w |
+| HG21 | Min boiler temp (Wolf manual: must be set above 40 °C to prevent damage) | 20–60 °C | r/w |
+| HG22 | Max boiler temp | 50–90 °C | r/w |
 | HG90 | Burner operating hours | h | r |
 | HG91 | Burner starts | lower word | r |
 
@@ -96,5 +96,6 @@ address 35: slave  MF=Kromschroeder  SW=0204  (BM slave)
 
 ## References
 
+- Wolf installation manual CGU-2/CGG-2 (3062159_1209) — HG parameter ranges and the HG21 note; the ranges of HG16, HG17 and HG22 come from the Wolf parameter list in ism7mqtt
 - [ism7mqtt](https://github.com/zivillian/ism7mqtt) — Wolf SmartSet parameter extraction (TelegramNr mapping)
 - FHEM forum topic 95173 — early Wolf CGG-2 eBUS findings
