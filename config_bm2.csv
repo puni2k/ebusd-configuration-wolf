@@ -37,3 +37,20 @@ r,bm2,kuehlkurve_endpunkt,Endpunkt Kuehlkurve (AT),,35,5022,56492A,kuehlkurve_en
 r,bm2,kuehlkurve_startpunkt,Startpunkt Kuehlkurve (AT),,35,5022,B24A2A,kuehlkurve_startpunkt,,SIN,10,°C,Startpunkt Kuehlkurve (AT)
 r,bm2,zeitprogramm,Zeitprogramm Heizen,,35,5022,7BAF27,zeitprogramm,,UIN,0x01=Programm 1;0x02=Programm 2;0x03=Programm 3,,Zeitprogramm Heizen
 r,bm2,zeitprogramm_kuehlen,Zeitprogramm Kuehlen,,35,5022,C6462A,zeitprogramm_kuehlen,,UIN,0x01=Programm 1;0x02=Programm 2;0x03=Programm 3,,Zeitprogramm Kuehlen
+w,bm2,set_temperaturwahl_m40,Temperaturwahl auf -4.0 setzen,,35,5023,D8B527,wert,,HEX:6,=d8ff5d010000,,TelegramNr 10165 Wert -4.0 + Suffix
+w,bm2,set_temperaturwahl_m35,Temperaturwahl auf -3.5 setzen,,35,5023,B0B527,wert,,HEX:6,=ddff5d010000,,TelegramNr 10165 Wert -3.5 + Suffix
+w,bm2,set_temperaturwahl_m30,Temperaturwahl auf -3.0 setzen,,35,5023,04B527,wert,,HEX:6,=e2ff5d010000,,TelegramNr 10165 Wert -3.0 + Suffix
+w,bm2,set_temperaturwahl_m25,Temperaturwahl auf -2.5 setzen,,35,5023,6CB527,wert,,HEX:6,=e7ff5d010000,,TelegramNr 10165 Wert -2.5 + Suffix
+w,bm2,set_temperaturwahl_m20,Temperaturwahl auf -2.0 setzen,,35,5023,2CB527,wert,,HEX:6,=ecff5d010000,,TelegramNr 10165 Wert -2.0 + Suffix
+w,bm2,set_temperaturwahl_m15,Temperaturwahl auf -1.5 setzen,,35,5023,ECB527,wert,,HEX:6,=f1ff5d010000,,TelegramNr 10165 Wert -1.5 + Suffix
+w,bm2,set_temperaturwahl_m10,Temperaturwahl auf -1.0 setzen,,35,5023,F8B527,wert,,HEX:6,=f6ff5d010000,,TelegramNr 10165 Wert -1.0 + Suffix
+w,bm2,set_temperaturwahl_m05,Temperaturwahl auf -0.5 setzen,,35,5023,3CB527,wert,,HEX:6,=fbff5d010000,,TelegramNr 10165 Wert -0.5 + Suffix
+w,bm2,set_temperaturwahl_p00,Temperaturwahl auf +0.0 setzen,,35,5023,CCB527,wert,,HEX:6,=00005d010000,,TelegramNr 10165 Wert +0.0 + Suffix
+w,bm2,set_temperaturwahl_p05,Temperaturwahl auf +0.5 setzen,,35,5023,A4B527,wert,,HEX:6,=05005d010000,,TelegramNr 10165 Wert +0.5 + Suffix
+w,bm2,set_temperaturwahl_p10,Temperaturwahl auf +1.0 setzen,,35,5023,1CB527,wert,,HEX:6,=0a005d010000,,TelegramNr 10165 Wert +1.0 + Suffix
+w,bm2,set_temperaturwahl_p15,Temperaturwahl auf +1.5 setzen,,35,5023,74B527,wert,,HEX:6,=0f005d010000,,TelegramNr 10165 Wert +1.5 + Suffix
+w,bm2,set_temperaturwahl_p20,Temperaturwahl auf +2.0 setzen,,35,5023,30B527,wert,,HEX:6,=14005d010000,,TelegramNr 10165 Wert +2.0 + Suffix
+w,bm2,set_temperaturwahl_p25,Temperaturwahl auf +2.5 setzen,,35,5023,F4B527,wert,,HEX:6,=19005d010000,,TelegramNr 10165 Wert +2.5 + Suffix
+w,bm2,set_temperaturwahl_p30,Temperaturwahl auf +3.0 setzen,,35,5023,E0B527,wert,,HEX:6,=1e005d010000,,TelegramNr 10165 Wert +3.0 + Suffix
+w,bm2,set_temperaturwahl_p35,Temperaturwahl auf +3.5 setzen,,35,5023,28B527,wert,,HEX:6,=23005d010000,,TelegramNr 10165 Wert +3.5 + Suffix
+w,bm2,set_temperaturwahl_p40,Temperaturwahl auf +4.0 setzen,,35,5023,68B527,wert,,HEX:6,=28005d010000,,TelegramNr 10165 Wert +4.0 + Suffix
