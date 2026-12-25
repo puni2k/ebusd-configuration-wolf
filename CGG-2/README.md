@@ -27,13 +27,21 @@ QQ=0f / ZZ=0a  — Funk-Empfänger (wireless receiver)
 | `temp_burner` | CC0D00 | Boiler temperature °C |
 | `performance_burner` | CC6F01 | Modulation % |
 | `performance_pump` | CC5727 | Pump speed % |
-| `no_of_firing` | CC2602 | Burner starts (total) |
+| `no_of_firing` | CC2602 | Burner starts, lower word |
 | `op_hrs_heating` | CC2A02 | Burner operating hours |
+| `op_hrs_supply` | CC2802 | Mains-on hours, lower word |
 | `pressure` | CC1A27 | System pressure bar |
 | `vorlauf_soll` | b80200 | Flow setpoint °C |
 | `vorlauf_ist` | 280d00 | Flow actual °C |
 | `warmwasser_soll` | e40300 | DHW setpoint °C |
 | `warmwasser_ist` | cc0e00 | DHW actual °C |
+
+Burner starts and mains-on hours are 32-bit counters:
+
+```
+burner starts  = tn551_high_word * 65536 + hg91
+mains-on hours = tn553_high_word * 65536 + hg9x
+```
 
 ### HG Parameters (circuit: feuerung)
 
@@ -58,7 +66,7 @@ Read: ZZ=08, PBSB=5022. Write: ZZ=03, PBSB=5023 with suffix `9d010000`. ebusd co
 | HG74 | Fan speed | U/sec | r |
 | HG75 | DHW flow rate | l/min | r |
 | HG90 | Burner operating hours | h | r |
-| HG91 | Burner starts | — | r |
+| HG91 | Burner starts | lower word | r |
 
 ### Error History
 
