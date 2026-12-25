@@ -34,6 +34,10 @@ QQ=0f / ZZ=0a  — Funk-Empfänger (wireless receiver)
 | `warmwasser_soll` | e40300 | DHW setpoint °C |
 | `warmwasser_ist` | cc0e00 | DHW actual °C |
 | `pwm_pumpe` | 6d6d01 | Pump speed % |
+| `tn914_luefter_hg` | fb9203 | Exhaust fan speed rpm |
+| `tn374_hgstatus` | 617601 | Boiler status |
+| `tn370_bits_hg` | 4d7201 | Inputs, bit field |
+| `tn371_bits` | 117301 | Outputs, bit field |
 
 Burner starts and mains-on hours are 32-bit counters:
 
@@ -41,6 +45,20 @@ Burner starts and mains-on hours are 32-bit counters:
 burner starts  = tn551_high_word * 65536 + hg91
 mains-on hours = tn553_high_word * 65536 + hg9x
 ```
+
+`tn374_hgstatus`, values observed on this unit: 0 standby, 2 burner on for heating, 3 heat demand, 5 lockout time with heat demand, 6 overrun after heating, 15 DHW cylinder charging, 17 overrun after DHW charging.
+
+Bit fields (bits counted from 0; names from the Wolf parameter list in ism7mqtt):
+
+| Bit | `tn370_bits_hg` (inputs) | `tn371_bits` (outputs) |
+|---|---|---|
+| 1 | | gas valve 1 |
+| 2 | | gas valve 2 |
+| 3 | flame | exhaust fan |
+| 4 | input E1 | pump |
+| 5 | safety temperature limiter (STB) | 3-way valve (DHW) |
+| 6 | | output A1 |
+| 7 | demand; on this unit only set during DHW cylinder charging | |
 
 ### HG Parameters (circuit: feuerung)
 
