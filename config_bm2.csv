@@ -15,3 +15,56 @@ r,bm2,vorlauftemperatur_heizkurve,Vorlauftemperatur Heizkurve,,35,5022,CC7C27,vo
 w,bm2,vorlauftemperatur_heizkurve,Vorlauftemperatur Heizkurve,,35,5023,007C27,vorlauftemperatur_heizkurve,,SIN,10,,Vorlauftemperatur Heizkurve
 r,bm2,warmwasser_1h,1x Warmwasser,,35,5022,CC8527,warmwasser_1h,,UIN,0x00=Aus;0x01=Ein,,1x Warmwasser
 w,bm2,warmwasser_1h,1x Warmwasser,,35,5023,008527,warmwasser_1h,,UIN,,,1x Warmwasser
+r,bm2,programmwahl_wp,Programmwahl Heizen/Kuehlen (TelegramNr 9025),,35,5022,074123,programmwahl_wp,,UIN,0x00=Standby;0x01=Auto;0x02=Auto Heizen;0x03=Auto Kuehlen;0x04=Permanent;0x05=Permanent Kuehlen;0x06=Sparen,,Programmwahl Heizen/Kuehlen (TelegramNr 9025)
+r,bm2,programmwahl_kuehlkreis,Programmwahl reiner Kuehlkreis (TelegramNr 9026),,35,5022,E34223,programmwahl_kuehlkreis,,UIN,0x00=Standby;0x01=Auto;0x02=Permanent Kuehlen,,Programmwahl reiner Kuehlkreis (TelegramNr 9026)
+r,bm2,kreisart,Kreisart,,35,5022,372D23,kreisart,,UIN,0x00=Heizkreis;0x01=Heizkreis + Kuehlkreis;0x02=Kuehlkreis,,Kreisart
+r,bm2,kreisart_aktuell,aktuelle Kreisart mit Heizgeraet,,35,5022,5B4023,kreisart_aktuell,,UIN,0x00=Heizkreis;0x01=Heizkreis + Kuehlkreis;0x02=Kuehlkreis,,aktuelle Kreisart mit Heizgeraet
+r,bm2,reglertyp,Reglertyp,,35,5022,EC9214,reglertyp,,UIN,0x00=Notbetrieb;0x01=Witterungsgefuehrt;0x02=Reiner Raumregler;0x03=Witterungsgefuehrt mit Raumeinfluss;0x04=Erweiterter Raumeinfluss,,Reglertyp
+r,bm2,anforderung_heizkreis,Anforderung Heizkreis,,35,5022,57AB27,anforderung_heizkreis,,UIN,0x00=Initialisierung;0x01=Deaktiviert;0x02=Estrichtrocknung;0x03=Schornsteinfeger;0x04=Telefonfernschalter;0x05=Partymodus;0x06=Urlaubsmodus;0x07=Automatik ein;0x08=Automatik aus;0x09=Permanentbetrieb;0x0a=Sparbetrieb;0x0b=Standby;0x0c=Externe Deaktivierung;0x0d=SmartHome;0x0e=Automatik Kuehlen Ein;0x0f=Automatik Kuehlen Aus;0x10=Permanent Kuehlen,,Anforderung Heizkreis
+r,bm2,heizkreis_status,Heizkreis Status,,35,5022,9FAC27,heizkreis_status,,UIN,0x00=Aus;0x01=Heizbetrieb;0x02=Absenkbetrieb;0x03=Eco;0x04=Absenkstop;0x05=AT Abschaltung;0x06=RT Abschaltung;0x07=AT Frostschutz;0x08=RT Frostschutz;0x09=SmartHome;0x0a=Warmwasservorrang;0x0b=Kuehlbetrieb;0x0c=TPW ausgeloest;0x0d=Heizvorrang vor Kuehlen,,Heizkreis Status
+r,bm2,vorlauftemperatur,Vorlauftemperatur (Heizkreis),,35,5022,1F8727,vorlauftemperatur,,SIN,10,°C,Vorlauftemperatur (Heizkreis)
+r,bm2,aussentemperatur_gemittelt,Gemittelte Aussentemperatur,,35,5022,4BC327,aussentemperatur_gemittelt,,SIN,10,°C,Gemittelte Aussentemperatur
+r,bm2,tagtemperatur,Tagtemperatur,,35,5022,FB7D27,tagtemperatur,,SIN,10,°C,Tagtemperatur
+r,bm2,tagtemperatur_kuehlen,Tagtemperatur Kuehlen,,35,5022,C24F2A,tagtemperatur_kuehlen,,SIN,10,°C,Tagtemperatur Kuehlen
+r,bm2,sparfaktor,Sparfaktor,,35,5022,8B8127,sparfaktor,,SIN,10,K,Sparfaktor
+r,bm2,wiso_umschaltung,Winter/Sommer Umschaltung,,35,5022,251601,wiso_umschaltung,,SIN,10,°C,Winter/Sommer Umschaltung
+r,bm2,eco_abs,ECO/ABS,,35,5022,791701,eco_abs,,SIN,10,°C,ECO/ABS
+r,bm2,raumeinfluss,Raumeinfluss,,35,5022,4E8B02,raumeinfluss,,UIN,0x00=Aus;0x01=Ein,,Raumeinfluss
+r,bm2,raumeinfluss_kuehlen,Raumeinfluss Kuehlen,,35,5022,8F2F23,raumeinfluss_kuehlen,,UIN,0x00=Aus;0x01=Ein,,Raumeinfluss Kuehlen
+r,bm2,kuehlkurve_vl_ende,Endtemperatur VL Kuehlkurve,,35,5022,9A472A,kuehlkurve_vl_ende,,SIN,10,°C,Endtemperatur VL Kuehlkurve
+r,bm2,kuehlkurve_vl_start,Starttemperatur VL Kuehlkurve,,35,5022,0A482A,kuehlkurve_vl_start,,SIN,10,°C,Starttemperatur VL Kuehlkurve
+r,bm2,kuehlkurve_endpunkt,Endpunkt Kuehlkurve (AT),,35,5022,56492A,kuehlkurve_endpunkt,,SIN,10,°C,Endpunkt Kuehlkurve (AT)
+r,bm2,kuehlkurve_startpunkt,Startpunkt Kuehlkurve (AT),,35,5022,B24A2A,kuehlkurve_startpunkt,,SIN,10,°C,Startpunkt Kuehlkurve (AT)
+r,bm2,zeitprogramm,Zeitprogramm Heizen,,35,5022,7BAF27,zeitprogramm,,UIN,0x01=Programm 1;0x02=Programm 2;0x03=Programm 3,,Zeitprogramm Heizen
+r,bm2,zeitprogramm_kuehlen,Zeitprogramm Kuehlen,,35,5022,C6462A,zeitprogramm_kuehlen,,UIN,0x01=Programm 1;0x02=Programm 2;0x03=Programm 3,,Zeitprogramm Kuehlen
+w,bm2,set_temperaturwahl_m40,Temperaturwahl auf -4.0 setzen,,35,5023,D8B527,wert,,HEX:6,=d8ff5d010000,,TelegramNr 10165 Wert -4.0 + Suffix
+w,bm2,set_temperaturwahl_m35,Temperaturwahl auf -3.5 setzen,,35,5023,B0B527,wert,,HEX:6,=ddff5d010000,,TelegramNr 10165 Wert -3.5 + Suffix
+w,bm2,set_temperaturwahl_m30,Temperaturwahl auf -3.0 setzen,,35,5023,04B527,wert,,HEX:6,=e2ff5d010000,,TelegramNr 10165 Wert -3.0 + Suffix
+w,bm2,set_temperaturwahl_m25,Temperaturwahl auf -2.5 setzen,,35,5023,6CB527,wert,,HEX:6,=e7ff5d010000,,TelegramNr 10165 Wert -2.5 + Suffix
+w,bm2,set_temperaturwahl_m20,Temperaturwahl auf -2.0 setzen,,35,5023,2CB527,wert,,HEX:6,=ecff5d010000,,TelegramNr 10165 Wert -2.0 + Suffix
+w,bm2,set_temperaturwahl_m15,Temperaturwahl auf -1.5 setzen,,35,5023,ECB527,wert,,HEX:6,=f1ff5d010000,,TelegramNr 10165 Wert -1.5 + Suffix
+w,bm2,set_temperaturwahl_m10,Temperaturwahl auf -1.0 setzen,,35,5023,F8B527,wert,,HEX:6,=f6ff5d010000,,TelegramNr 10165 Wert -1.0 + Suffix
+w,bm2,set_temperaturwahl_m05,Temperaturwahl auf -0.5 setzen,,35,5023,3CB527,wert,,HEX:6,=fbff5d010000,,TelegramNr 10165 Wert -0.5 + Suffix
+w,bm2,set_temperaturwahl_p00,Temperaturwahl auf +0.0 setzen,,35,5023,CCB527,wert,,HEX:6,=00005d010000,,TelegramNr 10165 Wert +0.0 + Suffix
+w,bm2,set_temperaturwahl_p05,Temperaturwahl auf +0.5 setzen,,35,5023,A4B527,wert,,HEX:6,=05005d010000,,TelegramNr 10165 Wert +0.5 + Suffix
+w,bm2,set_temperaturwahl_p10,Temperaturwahl auf +1.0 setzen,,35,5023,1CB527,wert,,HEX:6,=0a005d010000,,TelegramNr 10165 Wert +1.0 + Suffix
+w,bm2,set_temperaturwahl_p15,Temperaturwahl auf +1.5 setzen,,35,5023,74B527,wert,,HEX:6,=0f005d010000,,TelegramNr 10165 Wert +1.5 + Suffix
+w,bm2,set_temperaturwahl_p20,Temperaturwahl auf +2.0 setzen,,35,5023,30B527,wert,,HEX:6,=14005d010000,,TelegramNr 10165 Wert +2.0 + Suffix
+w,bm2,set_temperaturwahl_p25,Temperaturwahl auf +2.5 setzen,,35,5023,F4B527,wert,,HEX:6,=19005d010000,,TelegramNr 10165 Wert +2.5 + Suffix
+w,bm2,set_temperaturwahl_p30,Temperaturwahl auf +3.0 setzen,,35,5023,E0B527,wert,,HEX:6,=1e005d010000,,TelegramNr 10165 Wert +3.0 + Suffix
+w,bm2,set_temperaturwahl_p35,Temperaturwahl auf +3.5 setzen,,35,5023,28B527,wert,,HEX:6,=23005d010000,,TelegramNr 10165 Wert +3.5 + Suffix
+w,bm2,set_temperaturwahl_p40,Temperaturwahl auf +4.0 setzen,,35,5023,68B527,wert,,HEX:6,=28005d010000,,TelegramNr 10165 Wert +4.0 + Suffix
+w,bm2,set_programmwahl_standby,Programmwahl auf standby setzen,,35,5023,704123,wert,,HEX:6,=00005d010000,,TelegramNr 9025 Wert 0 + Suffix
+w,bm2,set_programmwahl_auto,Programmwahl auf auto setzen,,35,5023,E04123,wert,,HEX:6,=01005d010000,,TelegramNr 9025 Wert 1 + Suffix
+w,bm2,set_programmwahl_auto_heizen,Programmwahl auf auto_heizen setzen,,35,5023,0C4123,wert,,HEX:6,=02005d010000,,TelegramNr 9025 Wert 2 + Suffix
+w,bm2,set_programmwahl_auto_kuehlen,Programmwahl auf auto_kuehlen setzen,,35,5023,9C4123,wert,,HEX:6,=03005d010000,,TelegramNr 9025 Wert 3 + Suffix
+w,bm2,set_programmwahl_permanent,Programmwahl auf permanent setzen,,35,5023,884123,wert,,HEX:6,=04005d010000,,TelegramNr 9025 Wert 4 + Suffix
+w,bm2,set_programmwahl_permanent_kuehlen,Programmwahl auf permanent_kuehlen setzen,,35,5023,184123,wert,,HEX:6,=05005d010000,,TelegramNr 9025 Wert 5 + Suffix
+w,bm2,set_programmwahl_sparen,Programmwahl auf sparen setzen,,35,5023,F44123,wert,,HEX:6,=06005d010000,,TelegramNr 9025 Wert 6 + Suffix
+r,bm2,urlaubsmodus,Urlaubsmodus,,35,5022,B7A127,urlaubsmodus,,UIN,0x00=Aus;0x01=Ein,,Urlaubsmodus
+r,bm2,urlaubsmodus_start_zeit,Urlaubsmodus Start Uhrzeit,,35,5022,C7A427,urlaubsmodus_start_zeit,,VTM,,,Urlaubsmodus Start Uhrzeit
+r,bm2,urlaubsmodus_start_datum,Urlaubsmodus Start Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000),,35,5022,9BA527,urlaubsmodus_start_datum,,HEX:2,,,Urlaubsmodus Start Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000)
+r,bm2,urlaubsmodus_ende_zeit,Urlaubsmodus Ende Uhrzeit,,35,5022,53A227,urlaubsmodus_ende_zeit,,VTM,,,Urlaubsmodus Ende Uhrzeit
+r,bm2,urlaubsmodus_ende_datum,Urlaubsmodus Ende Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000),,35,5022,0FA327,urlaubsmodus_ende_datum,,HEX:2,,,Urlaubsmodus Ende Datum (uint16 LE: Bit 0-4 Tag-1; Bit 5-8 Monat-1; Bit 9-15 Jahr-2000)
+w,bm2,set_urlaubsmodus_ein,Urlaubsmodus einschalten,,35,5023,A8A127,wert,,HEX:6,=01005d010000,,TelegramNr 10145 Wert 1 + Suffix
+w,bm2,set_urlaubsmodus_aus,Urlaubsmodus ausschalten,,35,5023,38A127,wert,,HEX:6,=00005d010000,,TelegramNr 10145 Wert 0 + Suffix
